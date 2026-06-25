@@ -1,0 +1,6 @@
+{
+  "name": "CivicHero",
+  "description": "An AI-powered Hyperlocal Civic Intelligence Platform for Indian Citizens to report, verify, and track public issues through a multi-agent ecosystem.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

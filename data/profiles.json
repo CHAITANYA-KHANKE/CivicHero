@@ -1,0 +1,30 @@
+[
+  {
+    "uid": "user-anil",
+    "name": "Anil Kumar",
+    "email": "anil.kumar@gmail.com",
+    "points": 380,
+    "level": 3,
+    "reportsCount": 5,
+    "verifiedReportsCount": 4,
+    "badges": [
+      "Pothole Patrol",
+      "First Responder",
+      "Civic Warrior"
+    ],
+    "languagePreference": "en"
+  },
+  {
+    "uid": "user-shyam",
+    "name": "Shyam Sunder",
+    "email": "shyam.s@gmail.com",
+    "points": 150,
+    "level": 1,
+    "reportsCount": 2,
+    "verifiedReportsCount": 1,
+    "badges": [
+      "Eco Guardian"
+    ],
+    "languagePreference": "mr"
+  }
+]

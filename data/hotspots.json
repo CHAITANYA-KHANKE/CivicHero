@@ -1,0 +1,24 @@
+[
+  {
+    "id": "h-1",
+    "category": "potholes",
+    "city": "Bengaluru",
+    "lat": 12.9562,
+    "lng": 77.7011,
+    "issueCount": 8,
+    "riskLevel": "high",
+    "predictionDetails": "Outer Ring Road (ORR) is showing high asphalt degradation. Heavy monsoon showers in July are predicted to cause 4x more potholes in this section.",
+    "recurringCount": 3
+  },
+  {
+    "id": "h-2",
+    "category": "garbage_dumping",
+    "city": "Pune",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "issueCount": 5,
+    "riskLevel": "moderate",
+    "predictionDetails": "Commercial vendors are using Kothrud boundaries due to lack of a nearby municipal recycling point. Expect illegal dumps to increase.",
+    "recurringCount": 2
+  }
+]

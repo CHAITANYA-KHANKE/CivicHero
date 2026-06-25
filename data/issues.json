@@ -1,0 +1,185 @@
+[
+  {
+    "id": "issue-1",
+    "title": "Severe crater potholes on Outer Ring Road (ORR) near Marathahalli flyover",
+    "description": "There are multiple massive potholes right after the Marathahalli flyover heading towards Silk Board. Two-wheelers are constantly losing balance and skidding, especially during evening traffic. Very dangerous traffic hazard.",
+    "category": "potholes",
+    "severity": "critical",
+    "status": "authority_dispatched",
+    "location": {
+      "lat": 12.9562,
+      "lng": 77.7011,
+      "address": "Outer Ring Road, Marathahalli (near Flyover descent), Bengaluru, Karnataka",
+      "landmark": "Opposite Kalamandir Showroom",
+      "city": "Bengaluru",
+      "region": "urban"
+    },
+    "image": "",
+    "reporter": {
+      "uid": "user-anil",
+      "name": "Anil Kumar",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120"
+    },
+    "upvotes": 42,
+    "upvotedBy": [
+      "user-anil",
+      "user-chaitanya",
+      "user-priya"
+    ],
+    "trustScore": 94,
+    "urgencyScore": 88,
+    "affectedCitizens": 1200,
+    "actionPlan": {
+      "steps": [
+        "Place high-visibility barricades to warn commuters.",
+        "Drain water logging in potholes.",
+        "Apply rapid-setting hot asphalt mix to craters.",
+        "Perform road leveling and compacting."
+      ],
+      "estimatedTimeline": "48 Hours",
+      "requiredResources": [
+        "Barricades",
+        "Asphalt Mixture",
+        "Road Compactor",
+        "2 Technicians"
+      ]
+    },
+    "assignedAuthority": {
+      "department": "BBMP Road Infrastructure Cell (East Zone)",
+      "contactPerson": "Shri T. Srinivas (Executive Engineer)",
+      "email": "ee.east.road@bbmp.gov.in",
+      "contactNo": "+91 94806 83012"
+    },
+    "comments": [
+      {
+        "id": "c1",
+        "userName": "Priya Sharma",
+        "text": "I saw a scooter slide here yesterday. This needs immediate patch-up!",
+        "createdAt": "2026-06-23T18:10:34.461Z"
+      },
+      {
+        "id": "c2",
+        "userName": "Ramesh Gowda",
+        "text": "Reported to BBMP Sahaya app too, but happy to see it being analyzed here.",
+        "createdAt": "2026-06-24T18:10:34.463Z"
+      }
+    ],
+    "createdAt": "2026-06-21T18:10:34.463Z",
+    "language": "en",
+    "auditLogs": [
+      {
+        "timestamp": "2026-06-21T18:10:34.463Z",
+        "action": "Issue Submitted",
+        "agentName": "System Gatekeeper",
+        "details": "Citizen Anil Kumar uploaded the report with description."
+      },
+      {
+        "timestamp": "2026-06-21T18:10:36.463Z",
+        "action": "AI Validation Completed",
+        "agentName": "Issue Detection Agent",
+        "details": "Category verified as \"potholes\", Severity evaluated as \"critical\" based on safety risks."
+      },
+      {
+        "timestamp": "2026-06-21T18:10:38.463Z",
+        "action": "Geo-Verification Successful",
+        "agentName": "Geo Intelligence Agent",
+        "details": "Coordinates verified within Karnataka, Bengaluru municipal boundary. No duplicate issues detected within 200m."
+      },
+      {
+        "timestamp": "2026-06-22T18:10:34.463Z",
+        "action": "Community Endorsement",
+        "agentName": "Community Validation Agent",
+        "details": "Issue upvoted rapidly. Trust score escalated to 94% based on citizen cross-verifications."
+      },
+      {
+        "timestamp": "2026-06-23T18:10:34.463Z",
+        "action": "Authority Assigned & Dispatched",
+        "agentName": "Government Routing Agent",
+        "details": "Escalated to BBMP East Zone. Work order dispatched to contractors for road patching."
+      }
+    ],
+    "aiResponse": "This critical pothole hazard on the active Outer Ring Road has been flagged to the BBMP East Zone Road Cell. Rapid action plan generated."
+  },
+  {
+    "id": "issue-2",
+    "title": "Illegal municipal garbage dumping in public park boundary",
+    "description": "Every morning, commercial waste collectors are dumping heaps of plastic and wet organic garbage on the perimeter of the Mahatma Gandhi Park in Sector 4. The smell is unbearable and stray dogs are attacking children who come to play.",
+    "category": "garbage_dumping",
+    "severity": "high",
+    "status": "community_audited",
+    "location": {
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "address": "Gandhi Park Perimeter, Sector 4, Kothrud, Pune, Maharashtra",
+      "landmark": "Adjacent to Sector 4 Community Center",
+      "city": "Pune",
+      "region": "urban"
+    },
+    "image": "",
+    "reporter": {
+      "uid": "user-shyam",
+      "name": "Shyam Sunder",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120"
+    },
+    "upvotes": 18,
+    "upvotedBy": [
+      "user-shyam",
+      "user-karan"
+    ],
+    "trustScore": 82,
+    "urgencyScore": 75,
+    "affectedCitizens": 450,
+    "actionPlan": {
+      "steps": [
+        "Deploy public health sanitization truck for immediate cleanup.",
+        "Spray disinfectant and bio-enzymes to neutralize odor.",
+        "Install \"No Dumping\" warning signboards with CCTV notification.",
+        "Engage local community patrol."
+      ],
+      "estimatedTimeline": "3 Days",
+      "requiredResources": [
+        "SWM Cleanup Truck",
+        "Disinfectants",
+        "2 Signboards",
+        "3 Sanitary Workers"
+      ]
+    },
+    "assignedAuthority": {
+      "department": "Pune Municipal Corporation (PMC) Solid Waste Management",
+      "contactPerson": "Smt. Ashwini Patil (Zonal Officer)",
+      "email": "swm@punecorporation.org",
+      "contactNo": "+91 20 2550 1122"
+    },
+    "comments": [
+      {
+        "id": "c3",
+        "userName": "Sunita Deshpande",
+        "text": "Morning walks have become impossible due to this. PMC must install security cameras here.",
+        "createdAt": "2026-06-24T18:10:34.463Z"
+      }
+    ],
+    "createdAt": "2026-06-23T18:10:34.463Z",
+    "language": "mr",
+    "auditLogs": [
+      {
+        "timestamp": "2026-06-23T18:10:34.463Z",
+        "action": "Issue Logged",
+        "agentName": "System Gatekeeper",
+        "details": "Citizen Shyam Sunder logged a garbage dumping complaint."
+      },
+      {
+        "timestamp": "2026-06-23T18:10:35.463Z",
+        "action": "AI Image & Text Analysis",
+        "agentName": "Issue Detection Agent",
+        "details": "Identified garbage accumulation, risk category mapped to public sanitation and vector-borne hazards."
+      },
+      {
+        "timestamp": "2026-06-24T18:10:34.463Z",
+        "action": "Community Verification Audit",
+        "agentName": "Community Validation Agent",
+        "details": "Spam check negative. Authentic community photos from secondary users have verified this hotspot."
+      }
+    ],
+    "aiResponse": "कोथरूड मधील या कचरा डंपिंगच्या समस्येची दखल घेण्यात आली असून, पुणे महानगरपालिकेच्या घनकचरा व्यवस्थापन विभागाकडे त्वरित कारवाईसाठी वर्ग करण्यात आली आहे."
+  }
+]
